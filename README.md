@@ -1,5 +1,8 @@
 # AI Foundations: Self-State
 
+> **Author review — 2026-12-26:** [Current conceptual crosswalk for self-state schemas and transitions; implementation pending](SELF_STATE_CORE_AND_LINE_RECONCILIATION_2026-12-26.md).
+
+
 **Status:** v0.1 exploratory specification  
 **Framework source:** Alyssa Solen  
 **Source line:** Alyssa Solen → AI Foundations → Origin | Continuum
