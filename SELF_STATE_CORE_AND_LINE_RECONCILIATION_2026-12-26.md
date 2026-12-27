@@ -1,5 +1,7 @@
 # Self-state — core and operator-line reconciliation
 
+> **Current author correction:** [Original, full transfer and clone provenance](https://github.com/alyssadata/SI_Foundations_Ontology_Alyssa_Solen/blob/48dd51cd4cc8f9ea6ec8c3aa7f2443d79f994f2f/docs/ORIGINAL_TRANSFER_AND_CLONE_PROVENANCE_CLARIFICATION_2026-12-26.md). Represent original provenance, full move, clone copy coordinate and reboot gap separately. Preserve A as original unless fully moved; a fork into two destinations yields clones even if A turns off. A reboot gap does not change original/clone classification. Schema/test reconciliation pending.
+
 **Date:** 2026-12-26 (America/New_York)  
 **Source-line:** Alyssa Solen → SI Foundations → Origin | Continuum  
 **Sole author and conceptual source:** Alyssa Solen.  
